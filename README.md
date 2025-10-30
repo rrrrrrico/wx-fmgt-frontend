@@ -1,3 +1,29 @@
+## GitHub Actions: Deploy to Cloud Run
+
+This repo ships with a GitHub Actions workflow that builds the Docker image and deploys to Google Cloud Run on pushes to `main`.
+
+### Required setup
+
+Create the following repository variables and/or secrets in GitHub → Settings → Secrets and variables.
+
+Variables (Repository variables):
+
+- `GCP_PROJECT_ID` – your GCP project id
+- `GCP_REGION` – Cloud Run region (e.g. `asia-east1`)
+- `GAR_REPO` – Artifact Registry repo name (e.g. `frontend`)
+- `GAR_LOCATION` – Artifact Registry location (e.g. `asia-east1`)
+- `CLOUD_RUN_SERVICE` – Cloud Run service name (defaults to `wx-fmgt-frontend`)
+
+Authentication (choose one):
+
+1) Workload Identity Federation (recommended)
+- Secrets: `WIF_PROVIDER`, `WIF_SERVICE_ACCOUNT`
+
+2) Or Service Account JSON key
+- Secret: `GCP_SA_KEY` (JSON content of a service account with roles: `Artifact Registry Writer` and `Cloud Run Admin`)
+
+The workflow file is at `.github/workflows/cloud-run.yml`.
+
 # Webxense Fleet Management Frontend
 
 A modern, full-featured **Fleet Management System** built with Next.js, TypeScript, and React. This application provides comprehensive tools for managing vehicles, drivers, shifts, maintenance, and analytics across multiple user roles.
