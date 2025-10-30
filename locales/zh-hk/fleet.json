@@ -1,0 +1,21 @@
+{
+  "dashboard": "儀表板",
+  "vehicles": "車輛",
+  "drivers": "司機",
+  "shifts": "班次",
+  "maintenance": "維護",
+  "accidents": "事故",
+  "reports": "報告",
+  "vehicle": "車輛",
+  "driver": "司機",
+  "shift": "班次",
+  "add_vehicle": "新增車輛",
+  "add_driver": "新增司機",
+  "schedule_shift": "安排班次",
+  "log_maintenance": "記錄維護",
+  "total_vehicles": "總車輛數",
+  "active_vehicles": "活躍車輛",
+  "total_drivers": "總司機數",
+  "active_drivers": "活躍司機"
+}
+

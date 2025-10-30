@@ -1,0 +1,21 @@
+{
+  "dashboard": "Dashboard",
+  "vehicles": "Vehicles",
+  "drivers": "Drivers",
+  "shifts": "Shifts",
+  "maintenance": "Maintenance",
+  "accidents": "Accidents",
+  "reports": "Reports",
+  "vehicle": "Vehicle",
+  "driver": "Driver",
+  "shift": "Shift",
+  "add_vehicle": "Add Vehicle",
+  "add_driver": "Add Driver",
+  "schedule_shift": "Schedule Shift",
+  "log_maintenance": "Log Maintenance",
+  "total_vehicles": "Total Vehicles",
+  "active_vehicles": "Active Vehicles",
+  "total_drivers": "Total Drivers",
+  "active_drivers": "Active Drivers"
+}
+

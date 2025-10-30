@@ -1,0 +1,24 @@
+{
+  "app_name": "Webxense 车队管理",
+  "welcome": "欢迎",
+  "loading": "加载中...",
+  "save": "保存",
+  "cancel": "取消",
+  "delete": "删除",
+  "edit": "编辑",
+  "add": "添加",
+  "search": "搜索",
+  "filter": "筛选",
+  "actions": "操作",
+  "status": "状态",
+  "date": "日期",
+  "time": "时间",
+  "yes": "是",
+  "no": "否",
+  "confirm": "确认",
+  "success": "成功",
+  "error": "错误",
+  "warning": "警告",
+  "info": "信息"
+}
+

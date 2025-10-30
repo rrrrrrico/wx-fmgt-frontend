@@ -1,0 +1,8 @@
+{
+  "locales": ["en", "zh-cn", "zh-hk"],
+  "defaultLocale": "en",
+  "pages": {
+    "*": ["common", "auth", "fleet", "admin", "driver"]
+  }
+}
+

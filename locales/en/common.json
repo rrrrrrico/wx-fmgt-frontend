@@ -1,0 +1,24 @@
+{
+  "app_name": "Webxense Fleet Management",
+  "welcome": "Welcome",
+  "loading": "Loading...",
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "edit": "Edit",
+  "add": "Add",
+  "search": "Search",
+  "filter": "Filter",
+  "actions": "Actions",
+  "status": "Status",
+  "date": "Date",
+  "time": "Time",
+  "yes": "Yes",
+  "no": "No",
+  "confirm": "Confirm",
+  "success": "Success",
+  "error": "Error",
+  "warning": "Warning",
+  "info": "Info"
+}
+
